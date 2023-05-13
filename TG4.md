@@ -1,1 +1,3 @@
-![TG4 - teste](https://user-images.githubusercontent.com/111699508/235380519-65152b2e-09f3-4ad5-9f27-91ceb1f3ccf3.jpeg)
+
+![WhatsApp Image 2023-05-07 at 17 44 51](https://github.com/Felipe-Garbi/Desenvolvimento-de-SI---II/assets/111699508/56bcf622-ff6f-40a9-8b65-b8e6969ba216)
+
