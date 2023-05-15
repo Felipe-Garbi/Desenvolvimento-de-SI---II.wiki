@@ -1,3 +1,6 @@
+**Descrição:** 
+[TG4 GRASP.pdf](https://github.com/Felipe-Garbi/Desenvolvimento-de-SI---II/files/11473267/TG4.GRASP.pdf)
 
-![WhatsApp Image 2023-05-07 at 17 44 51](https://github.com/Felipe-Garbi/Desenvolvimento-de-SI---II/assets/111699508/56bcf622-ff6f-40a9-8b65-b8e6969ba216)
+***
 
+![TG4 - II](https://github.com/Felipe-Garbi/Desenvolvimento-de-SI---II/assets/111699508/31305720-bc25-426d-91fb-7a0e9725ccb4)
